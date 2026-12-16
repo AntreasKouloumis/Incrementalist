@@ -1,0 +1,21 @@
+{
+  "name": "incrementalist",
+  "version": "0.1.0",
+  "description": "Turns one enormous, tedious task into an incremental game, from by hand to full automation, with cost curves, unlock points and a pacing check. Part of LudoGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/Incrementalist",
+  "repository": "https://github.com/AntreasKouloumis/Incrementalist",
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "incremental",
+    "idle",
+    "clicker",
+    "automation",
+    "pacing",
+    "ludograde"
+  ]
+}

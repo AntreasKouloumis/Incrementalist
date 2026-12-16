@@ -1,0 +1,21 @@
+{
+  "name": "com.ludograde.incrementalist",
+  "version": "0.1.0",
+  "displayName": "Incrementalist",
+  "description": "Incremental game scaffolding: a bulk chore queue, exponential cost curves with bulk and max-affordable formulas, big-number formatting, offline progress, and a pacing simulator that flags dead stretches. Part of LudoGrade.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "incremental",
+    "idle",
+    "clicker",
+    "automation",
+    "pacing",
+    "ludograde"
+  ],
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "documentationUrl": "https://github.com/AntreasKouloumis/Incrementalist"
+}
