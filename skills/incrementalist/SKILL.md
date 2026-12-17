@@ -43,7 +43,7 @@ Run the simulation in curves.md, with the package's `PacingSimulator` if Unity i
 ## Step 6: Hand off
 
 1. Write the design doc: the chore and its size, the ladder table, the curves, the pacing result with the gaps listed, and the naming check.
-2. Offer Unity scaffolding with the Incrementalist package (`https://github.com/AntreasKouloumis/Incrementalist.git?path=/Packages/com.ludograde.incrementalist`, after asking): a `ChoreQueue` for the work, `CostCurve` for prices, `BigNumberFormat` for display, `OfflineProgress` if it is idle, and the `PacingSimulator` setup used for the check.
+2. Offer Unity scaffolding with the Incrementalist package (`https://github.com/AntreasKouloumis/Incrementalist.git?path=/Packages/com.ludograde.incrementalist`, after asking): a `ChoreQueue` for the work, `CostCurve` for prices, `BigNumberFormat` for display, `OfflineProgress` if it is idle, `IncrementalSave` with `SaveFile` for saving (save on pause and quit, and on a timer), and the `PacingSimulator` setup used for the check.
 3. If the WaterCrack skill is installed, hand it the design with the intended behaviours (climb the ladder, use each new rung, come back to finish) for the incentive check. Watch for a rung that makes the previous one pointless too early, or an exploit that skips the ladder.
 
 ## Limits
