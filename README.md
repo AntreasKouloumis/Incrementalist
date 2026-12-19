@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="Incrementalist"></p>
+
 # Incrementalist
 
 Turns a huge chore into an incremental, from doing it by hand to full automation.
